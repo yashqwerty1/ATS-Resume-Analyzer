@@ -1,0 +1,302 @@
+# ============================================================
+# AI-RESUME-ANALYZER - ROOT .gitignore
+# ============================================================
+
+
+# ============================================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ============================================================
+
+# All .env files
+.env
+.env.*
+
+# Allow example environment files to be committed
+!.env.example
+
+# Explicit environment files
+backend/.env
+backend/.env.local
+backend/.env.production
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+
+# ============================================================
+# PYTHON
+# ============================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Explicit backend virtual environment
+backend/venv/
+backend/.venv/
+
+# Python testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checking
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# ============================================================
+# NODE.JS / NPM
+# ============================================================
+
+# Dependencies
+node_modules/
+
+# NPM cache/logs
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package manager caches
+.pnpm-store/
+
+
+# ============================================================
+# NEXT.JS
+# ============================================================
+
+# Next.js build output
+.next/
+
+# Next.js static export
+out/
+
+# Turbopack
+.turbo/
+
+# Explicit frontend generated folders
+frontend/.next/
+frontend/out/
+
+
+# ============================================================
+# BUILD / DIST FILES
+# ============================================================
+
+dist/
+build/
+
+# Explicit frontend build folders
+frontend/dist/
+frontend/build/
+
+
+# ============================================================
+# CACHE
+# ============================================================
+
+.cache/
+cache/
+tmp/
+temp/
+
+# Next.js cache
+frontend/.next/cache/
+
+# General application cache
+*.cache
+
+
+# ============================================================
+# LOGS
+# ============================================================
+
+*.log
+logs/
+
+
+# ============================================================
+# IDE / EDITORS
+# ============================================================
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Visual Studio
+.vs/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+
+# ============================================================
+# OPERATING SYSTEM
+# ============================================================
+
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+
+# ============================================================
+# PYTHON PACKAGING
+# ============================================================
+
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Wheel
+*.whl
+
+
+# ============================================================
+# DATABASE / LOCAL DATA
+# ============================================================
+
+*.sqlite
+*.sqlite3
+*.db
+
+# Local database files
+backend/*.sqlite
+backend/*.sqlite3
+backend/*.db
+
+
+# ============================================================
+# UPLOADED FILES / USER DATA
+# ============================================================
+
+# Resume uploads
+uploads/
+uploaded_files/
+
+# Explicit backend upload folders
+backend/uploads/
+backend/uploaded_files/
+
+# Generated results
+outputs/
+results/
+
+# Explicit frontend generated data
+frontend/outputs/
+frontend/results/
+
+
+# ============================================================
+# MACHINE LEARNING / AI MODEL FILES
+# ============================================================
+
+# Large model files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Serialized models
+*.pkl
+*.pickle
+*.joblib
+
+# TensorFlow / Keras
+*.h5
+*.hdf5
+
+# ONNX
+*.onnx
+
+# General model directories
+models/
+model/
+checkpoints/
+
+# Hugging Face cache
+.cache/huggingface/
+huggingface_cache/
+
+
+# ============================================================
+# GENERATED DOCUMENTS / REPORTS
+# ============================================================
+
+# Generated PDFs
+generated_pdfs/
+generated_reports/
+
+# Temporary PDF files
+*.tmp.pdf
+
+
+# ============================================================
+# FRONTEND GENERATED FILES
+# ============================================================
+
+# Coverage
+coverage/
+
+# TypeScript build information
+*.tsbuildinfo
+
+# ESLint cache
+.eslintcache
+
+
+# ============================================================
+# BACKEND GENERATED FILES
+# ============================================================
+
+# FastAPI / Uvicorn logs
+*.log
+
+# Python generated files
+*.pyc
+*.pyo
+
+# Local configuration
+config.local.*
+settings.local.*
+
+
+# ============================================================
+# SECURITY / SECRET FILES
+# ============================================================
+
+# Private keys
+*.pem
+*.key
+*.crt
+
+# Credential files
+credentials.json
+service-account.json
+serviceAccountKey.json
+
+# Secret configuration
+secrets/
+secret/
